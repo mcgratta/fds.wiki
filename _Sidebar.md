@@ -1,5 +1,5 @@
 Custom sidebar
 
-# Home
+# [Home](https://github.com/mcgratta/fds/wiki)
 
-## Second page
+### Second page
